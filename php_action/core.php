@@ -8,6 +8,7 @@ require_once 'db_connect.php';
 
 if(!$_SESSION['userId']) {
 	header('location:'.$store_url);	
+	exit;
 } 
 
 
